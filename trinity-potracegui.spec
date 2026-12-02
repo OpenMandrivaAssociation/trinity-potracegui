@@ -17,10 +17,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	TDE frontend for potrace [Trinity]
 Group:		Applications/Multimedia
-URL:		http://potracegui.sourceforge.net
+URL:		https://potracegui.sourceforge.net/
 
 License:	GPLv2+
 
